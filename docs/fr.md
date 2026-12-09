@@ -176,5 +176,6 @@ trajet.
 
 ## Licence
 
-Apache-2.0. TomTom est une marque de TomTom N.V. ; ce connecteur n'est ni
-affilié ni approuvé par TomTom.
+Apache-2.0.
+
+TomTom et son logo sont des marques de TomTom International BV. Cette intégration est non officielle, sans lien avec TomTom International BV ni approuvée par TomTom International BV.

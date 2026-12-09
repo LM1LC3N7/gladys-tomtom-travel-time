@@ -166,5 +166,6 @@ the key (never the key) and the instant each trip was last read.
 
 ## License
 
-Apache-2.0. TomTom is a trademark of TomTom N.V.; this connector is neither
-affiliated with nor endorsed by TomTom.
+Apache-2.0.
+
+TomTom and its logo are trademarks of TomTom International BV. This integration is unofficial and is not affiliated with, endorsed or sponsored by TomTom International BV.

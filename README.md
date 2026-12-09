@@ -59,3 +59,5 @@ Releases go through the **Release** workflow (Actions → Release); see
 ## License
 
 [Apache-2.0](LICENSE).
+
+TomTom and its logo are trademarks of TomTom International BV. This integration is unofficial and is not affiliated with, endorsed or sponsored by TomTom International BV.

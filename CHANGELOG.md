@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Cover: the official logo of TomTom (with its trademark notice; the owner is now TomTom International BV, read on tomtom.com, instead of TomTom N.V.)
+
 ## [0.1.3] - 2026-12-04
 
 ### Security
