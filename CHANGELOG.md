@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Cover: the TomTom logo is removed (section 8.1 of the TomTom terms of use reserves it); the trademark notice stays.
+
 ## [0.1.4] - 2026-12-09
 
 ### Changed

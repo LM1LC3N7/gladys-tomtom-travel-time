@@ -147,4 +147,4 @@ https://api.tomtom.com/routing/1/calculateRoute/<lat,lon>:<lat,lon>/json`,
 - Gladys houses as origin or destination (`location: true`).
 - Truck dimensions and weight.
 - A scene trigger when the delay passes a threshold.
-- Official logo (rule of Louis 2026-12-05): permitted. Logo = inline SVG of the header of https://www.tomtom.com (unmodified, black). https://www.tomtom.com/legal/terms-of-use/ section 8.1: marks and logos owned by TomTom and its affiliates, no licence granted, no usage ban specific to logos; no press kit found (media-assets page 404). Owner read: TomTom International BV (copyright line of the footer), replaces the unread "TomTom N.V.".
+- Official logo REMOVED (2026-12-09): https://www.tomtom.com/legal/terms-of-use/ section 8.1 reserves the TomTom name and logo (all rights reserved) and grants no licence; the logo of the lot 19 is withdrawn, trademark notice kept (owner TomTom International BV, footer).
