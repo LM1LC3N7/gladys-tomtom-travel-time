@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-09
+
 ### Changed
 
 - Cover: the TomTom logo is removed (section 8.1 of the TomTom terms of use reserves it); the trademark notice stays.
@@ -57,7 +59,8 @@ the notes of the version's GitHub Release.
 - "Test TomTom" button: one request, the planned and used requests, the last
   values of every trip.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-tomtom-travel-time/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-tomtom-travel-time/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/LM1LC3N7/gladys-tomtom-travel-time/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-tomtom-travel-time/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-tomtom-travel-time/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-tomtom-travel-time/compare/v0.1.1...v0.1.2
